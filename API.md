@@ -191,6 +191,12 @@ If the pets speed is lower than the opponents.
 **Return**: `bool`  
 **Examples**: `self.speed.slow`
 
+### `collected`
+If the pet is in your collection.
+
+**Return:** `bool`
+**Examples:** `enemy.collected`, `enemy(#2).collected`, `enemy(Chrominius).collected`
+
 # Status
 
 ### `active`
@@ -223,6 +229,12 @@ If the pet has been played.
 
 **Return**: `bool`  
 **Examples**: `self.played`
+
+### `trap`
+If the trap is usable (or potentially usable if enemy hp is low enough).
+
+**Return:** `bool`
+**Examples:** `catch [trap & enemy.hpp < 35]`
 
 # Battle
 
