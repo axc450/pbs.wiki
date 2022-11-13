@@ -194,20 +194,20 @@ If the pets speed is lower than the opponents.
 ### `collected`
 If the pet is in your collection.
 
-**Return:** `bool`
+**Return:** `bool`  
 **Examples:** `enemy.collected`, `enemy(#2).collected`, `enemy(Chrominius).collected`
 
 ### `collected.count`
 The number of pets in your collection
 
-**Return:** `value`
+**Return:** `value`  
 **Examples:** `enemy.collected.count`, `enemy(#2).collected.count`, `enemy(Chrominius).collected.count < 3`
 
 ### `collected.max`
 The maximum number of pets you could have in your collection.
 Currently returns `1` if the pet is a companion, or `3` if the pet is wild.
 
-**Return:**`value`
+**Return:**`value`  
 **Examples:** `self.collected.max`, `enemy(#2).collected.max = 3`
 
 # Status
