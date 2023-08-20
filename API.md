@@ -35,7 +35,7 @@ Passes your current turn.
 ### `test`
 Prints a message to the chat window.  
 This is useful why trying to debug a broken script.  
-The script will end when a `test` action is encounter if the following setting is enabled: "Stop script on 'test' action"
+The script will end when a `test` action is encountered if the following setting is enabled: "Stop script on 'test' action"
 
 **Selectors**:  
 **Examples**: `test(Hello world!)`
