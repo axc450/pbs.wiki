@@ -139,6 +139,17 @@ If the pets hp is lower than the opponents.
 **Return**: `bool`  
 **Examples**: `self.hp.high`
 
+### `hp.diff`
+The current pet's HP minus the current other pet HP.
+
+**Return**: `value`  
+**Examples**: `self.hp.diff > 300` (self has 300 more hp than enemy, e.g. self at 450 and enemy at 149 hp), `enemy.hp.diff > 300` (enemy has 300 more hp than own, e.g. enemy at 450 hp and self at 149 hp)
+
+### `hpp.diff`
+The current pet's HP percentage minus the current other pet HP percentage.
+
+**Return**: `value`  
+**Examples**: `self.hpp.diff > 30` (self hp percentage is 30 points more hp percentage than enemy, e.g. self at 10% and enemy at 41%), `enemy.hpp.diff > 30` (enemy hp percentage is 30 points more hp percentage than self e.g. enemy at 10% and self at 41%)
 ### `id`
 The pets id.
 
