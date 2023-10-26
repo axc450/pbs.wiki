@@ -121,10 +121,11 @@ If a pet has full hp.
 **Examples**: `self.hp.full`
 
 ### `hp.can_explode`
-If the damage from a pet self-destructing would kill the opponent.
+If the damage from the opponent pet self-destructing would kill the given pet.
 
 **Return**: `bool`  
-**Examples**: `self.hp.can_explode`
+**Examples**: `enemy.hp.can_explode` (will the `enemy` pet die if the `self` pet explodes?) or `self.hp.can_explode` (will the `self` pet die if the `enemy` pet explodes?)  
+**Note**: You will likely always want to use `use(explosion) [ enemy.hp.can_explode ]`
 
 ### `hp.high`
 If the pets hp is higher than the opponents.
