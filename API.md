@@ -120,12 +120,12 @@ If a pet has full hp.
 **Return**: `bool`  
 **Examples**: `self.hp.full`
 
-### `hp.can_explode`
+### `hp.can_be_exploded` (or `hp.can_explode`)
 If the damage from the opponent pet self-destructing would kill the given pet.
 
 **Return**: `bool`  
-**Examples**: `enemy.hp.can_explode` (will the `enemy` pet die if the `self` pet explodes?) or `self.hp.can_explode` (will the `self` pet die if the `enemy` pet explodes?)  
-**Note**: You will likely always want to use `use(explosion) [ enemy.hp.can_explode ]`
+**Examples**: `enemy.hp.can_be_exploded` (will the `enemy` pet die if the `self` pet explodes?) or `self.hp.can_be_exploded` (will the `self` pet die if the `enemy` pet explodes?)  
+**Note**: You will likely always want to use `use(explosion) [ enemy.hp.can_be_exploded ]`. Old scripts will be using `enemy.hp.can_explode` which is equivalent, but should be avoided due to being harder to understand.
 
 ### `hp.high`
 If the pets hp is higher than the opponents.
@@ -264,12 +264,12 @@ If the trap is usable (or potentially usable if enemy hp is low enough).
 
 # Battle
 
-### `weather`
+### `weather.exists` (or `weather`)
 If a weather effect is currently active.
 
 **Selectors**: `Name`, `ID`  
 **Return**: `bool`  
-**Examples**: `weather(Moonlight)`, `weather(#596)`
+**Examples**: `weather(Moonlight:596).exists` or `weather(Moonlight:596)`
 
 ### `weather.duration`
 The number of turns remaining for a weather effect.
