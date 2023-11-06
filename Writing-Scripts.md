@@ -2,7 +2,7 @@ The scripts are run every time you are prompted to choose an ability in a pet ba
 Instead of choosing an ability, the script will run, from top to bottom, and an ability will be selected. Each script action should go on its own line.
 
 # Actions
-Script actions will cause something to happen - usually this is selecting an ability, but support is also provided for passing, forfeiting, swapping pets and more. For a full list of actions and action details, see [API Actions](https://github.com/DengSir/tdBattlePetScript/wiki/API#actions).
+Script actions will cause something to happen - usually this is selecting an ability, but support is also provided for passing, forfeiting, swapping pets and more. For a full list of actions and action details, see [API Actions](./API#actions).
 
 A simple script containing an action could look like this:
 ```
